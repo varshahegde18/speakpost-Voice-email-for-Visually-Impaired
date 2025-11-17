@@ -1,0 +1,2 @@
+C:/SpeakPost_Copy1_Copy_Copy_FSA_Copy_Copy/speakpost_frontend/android/app/.cxx/RelWithDebInfo/2g59n4u6/x86_64/CMakeFiles/edit_cache.dir
+C:/SpeakPost_Copy1_Copy_Copy_FSA_Copy_Copy/speakpost_frontend/android/app/.cxx/RelWithDebInfo/2g59n4u6/x86_64/CMakeFiles/rebuild_cache.dir

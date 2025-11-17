@@ -1,0 +1,7 @@
+-keep class com.sun.jna.** { *; }
+-keepclassmembers class * extends com.sun.jna.** { public *; }
+-keep class ai.vosk.** { *; }
+-keepclassmembers class ai.vosk.** { public *; }
+-keep class androidx.biometric.** { *; }
+-keep class io.flutter.plugins.** { *; }
+-dontwarn com.google.android.gms.**

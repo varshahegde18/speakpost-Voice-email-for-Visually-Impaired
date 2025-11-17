@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "1036045329315",
+    "project_id": "speakpost-b9f23",
+    "storage_bucket": "speakpost-b9f23.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1036045329315:android:dfbb8672fe6c18e5897016",
+        "android_client_info": {
+          "package_name": "com.varshahegde.speakpost"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1036045329315-qbn0o69sm358fooaroa207k947e4snc1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdhpieEW-dlD1RZ56Bj5GzDx1706X88MQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1036045329315-qbn0o69sm358fooaroa207k947e4snc1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1036045329315-3094a6r4n98h3qkpgfkghm7dff67ih3t.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.speakpostFrontend"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
